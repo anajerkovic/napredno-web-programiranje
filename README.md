@@ -1,1 +1,2 @@
-# napredno_web_programiranje
+# Napredno Web Programiranje
+## Laboratorijske vježbe
