@@ -1,0 +1,116 @@
+:root {
+  --bg: #9a8c98;
+  --card: #f2eee4;
+  --text: #1f2937;
+  --muted: #6b7280;
+  --primary: #3e4260;
+  --primary-dark: #22223b;
+  --border: #c9ada7;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.5;
+}
+
+/* navigacija */
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  padding: 14px 32px;
+  background: var(--primary);
+}
+.nav .brand { color: #fff; font-weight: 700; font-size: 1.2rem; margin-right: auto; }
+.nav a { color: #e0e7ff; text-decoration: none; font-weight: 500; }
+.nav a:hover { color: #fff; }
+
+.container { max-width: 1100px; margin: 32px auto; padding: 0 20px; }
+.container.narrow { max-width: 560px; }
+
+h1 { margin: 0 0 20px; font-size: 1.8rem; }
+
+.panel {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .06);
+}
+
+/* gumbi i forme */
+input[type="file"] {
+  width: 100%;
+  padding: 14px;
+  border: 2px dashed var(--border);
+  border-radius: 10px;
+  background: #fafafa;
+  margin-bottom: 16px;
+}
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: var(--primary);
+  color: #fff;
+  border: 0;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  text-decoration: none;
+}
+.btn:hover { background: var(--primary-dark); }
+
+.msg {
+  padding: 12px 16px;
+  background: #eef2ff;
+  border-left: 4px solid var(--primary);
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+/* popis dokumenata */
+.doc-list { list-style: none; margin: 0; padding: 0; }
+.doc-list li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 0;
+  border-bottom: 1px solid var(--border);
+}
+.doc-list li:last-child { border-bottom: 0; }
+.doc-list .name { font-weight: 500; word-break: break-all; }
+.empty { color: var(--muted); text-align: center; }
+
+/* profili */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 20px;
+}
+.card {
+  background: var(--card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 24px 18px;
+  text-align: center;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, .06);
+  transition: transform .15s, box-shadow .15s;
+}
+.card:hover { transform: translateY(-4px); box-shadow: 0 8px 20px rgba(0, 0, 0, .1); }
+.card img {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #e0e7ff;
+  border: 3px solid var(--primary);
+  object-fit: cover;
+}
+.card h2 { margin: 12px 0 2px; font-size: 1.15rem; }
+.card .email { color: var(--primary); font-size: .9rem; text-decoration: none; word-break: break-all; }
+.card .bio { color: var(--muted); font-size: .9rem; margin: 12px 0 0; }

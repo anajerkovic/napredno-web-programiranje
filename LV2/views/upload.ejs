@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <title>Upload dokumenta</title>
+  <%- include('partials/head') %>
+</head>
+<body>
+  <%- include('partials/nav') %>
+  <div class="container narrow">
+    <h1>Upload i kriptiranje</h1>
+    <div class="panel">
+      <% if (message) { %><div class="msg"><%= message %></div><% } %>
+      <form method="POST" action="/upload" enctype="multipart/form-data">
+        <input type="file" name="document" accept=".pdf,.jpg,.jpeg,.png" required>
+        <button class="btn" type="submit">Uploadaj</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <title>Profili</title>
+  <%- include('partials/head') %>
+</head>
+<body>
+  <%- include('partials/nav') %>
+  <div class="container">
+    <h1>Profili (<%= people.length %>)</h1>
+    <div class="grid">
+      <% people.forEach(p => { %>
+        <div class="card">
+          <img src="<%= p.slika %>" alt="<%= p.ime %> <%= p.prezime %>">
+          <h2><%= p.ime %> <%= p.prezime %></h2>
+          <a class="email" href="mailto:<%= p.email %>"><%= p.email %></a>
+          <p class="bio"><%= p.zivotopis %></p>
+        </div>
+      <% }) %>
+    </div>
+  </div>
+</body>
+</html>

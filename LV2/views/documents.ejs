@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="hr">
+<head>
+  <title>Dokumenti</title>
+  <%- include('partials/head') %>
+</head>
+<body>
+  <%- include('partials/nav') %>
+  <div class="container narrow">
+    <h1>Kriptirani dokumenti</h1>
+    <div class="panel">
+      <% if (files.length === 0) { %>
+        <p class="empty">Nema uploadanih dokumenata.</p>
+      <% } else { %>
+        <ul class="doc-list">
+          <% files.forEach(f => { %>
+            <li>
+              <span class="name"><%= f.name %></span>
+              <a class="btn" href="/download/<%= encodeURIComponent(f.stored) %>">Preuzmi</a>
+            </li>
+          <% }) %>
+        </ul>
+      <% } %>
+    </div>
+  </div>
+</body>
+</html>

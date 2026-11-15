@@ -1,0 +1,10 @@
+INSERT INTO korisnici (id, ime, prezime, email)
+VALUES ('1', 'Ana', 'Anić', 'ana@mail.com');
+INSERT INTO korisnici (id, ime, prezime, email)
+VALUES ('2', 'Ivo', 'Ivić', 'ivo@mail.com');
+INSERT INTO korisnici (id, ime, prezime, email)
+VALUES ('3', 'Marko', 'O''Brien', 'marko@mail.com');
+INSERT INTO projekti (id, naziv, opis)
+VALUES ('1', 'Web shop', 'Frontend redizajn');
+INSERT INTO projekti (id, naziv, opis)
+VALUES ('2', 'Igrica', 'MonoGame projekt');
